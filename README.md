@@ -33,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0027-remove-element](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/0027-remove-element) |
 | [0075-sort-colors](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/0075-sort-colors) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
+| [0575-distribute-candies](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/0575-distribute-candies) |
 | [2535-difference-between-element-sum-and-digit-sum-of-an-array](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/2535-difference-between-element-sum-and-digit-sum-of-an-array) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/2798-number-of-employees-who-met-the-target) |
 ## Two Pointers
@@ -60,4 +61,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/0075-sort-colors) |
+## Hash Table
+|  |
+| ------- |
+| [0575-distribute-candies](https://github.com/code-with-manvendra/Leetcode_with_me-/tree/master/0575-distribute-candies) |
 <!---LeetCode Topics End-->
